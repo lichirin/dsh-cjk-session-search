@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CJK session search",
+    "description": "Searches Chinese and Japanese message content in the sidebar, which the bundled full-text index cannot match.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="CJK session search">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b6ef6"/>
+      <stop offset="1" stop-color="#7b3bf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <path d="M20 17h14" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M27 13v4" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M20 25h14" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M20 33h9" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  <circle cx="40" cy="38" r="9" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M46.5 44.5 53 51" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

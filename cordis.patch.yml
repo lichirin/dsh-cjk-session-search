@@ -1,0 +1,16 @@
+# Replaces the shipped session-query backend with a literal-substring provider
+# so sidebar search matches Chinese message content.
+#
+# The shipped `session-query-sqlite` row indexes with FTS5 `unicode61`, which
+# treats a run of Han characters between punctuation as one token, so word
+# queries never match. Disabling that row leaves the `sessionQuery` service to
+# this bundle, which reuses the same base class and overrides only search.
+
+- id: session-query-sqlite
+  disabled: true
+
+- insert:
+    - id: cjk-session-search
+      name: dsh-cjk-session-search
+      config:
+        path: !!js dshHomePath('session-search.db')

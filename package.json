@@ -1,0 +1,42 @@
+{
+  "name": "dsh-cjk-session-search",
+  "version": "0.1.0",
+  "description": "中文会话搜索dsh插件。用字面子串匹配替换 FTS5 分词索引，让侧边栏搜到中文内容。CJK-capable full-text search for DeepSeek Harness session history.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "session-search",
+    "cjk",
+    "chinese",
+    "full-text-search",
+    "sidebar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lichirin/dsh-cjk-session-search.git"
+  },
+  "license": "MIT"
+}
